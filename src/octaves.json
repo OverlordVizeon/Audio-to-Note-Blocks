@@ -1,0 +1,34 @@
+{
+    "octaves": {
+        "F#1-F2": {
+            "start": 10,
+            "instrument": "Didgeridoo",
+            "key_offset": 0
+        },
+        "F#2-F3": {
+            "start": 22,
+            "instrument": "Double Bass",
+            "key_offset": 12
+        },
+        "F#3-F4": {
+            "start": 34,
+            "instrument": "Harp",
+            "key_offset": 0
+        },
+        "F#4-F5": {
+            "start": 46,
+            "instrument": "Flute",
+            "key_offset": 0
+        },
+        "F#5-F6": {
+            "start": 58,
+            "instrument": "Flute",
+            "key_offset": 12
+        },
+        "F#6-F7": {
+            "start": 70,
+            "instrument": "Bell",
+            "key_offset": 12
+        }
+    }
+}

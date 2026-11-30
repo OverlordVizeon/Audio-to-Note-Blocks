@@ -1,0 +1,104 @@
+{
+    "instruments": {
+        "Harp": {
+            "id": 0,
+            "file": "harp.ogg",
+            "block": "any"
+        },
+        "Double Bass": {
+            "id": 1,
+            "file": "dbass.ogg",
+            "block": "wood"
+        },
+        "Bass Drum": {
+            "id": 2,
+            "file": "bdrum.ogg",
+            "block": "stone"
+        },
+        "Snare Drum": {
+            "id": 3,
+            "file": "sdrum.ogg",
+            "block": "sand"
+        },
+        "Click": {
+            "id": 4,
+            "file": "click.ogg",
+            "block": "glass"
+        },
+        "Guitar": {
+            "id": 5,
+            "file": "guitar.ogg",
+            "block": "wool"
+        },
+        "Flute": {
+            "id": 6,
+            "file": "flute.ogg",
+            "block": "clay"
+        },
+        "Bell": {
+            "id": 7,
+            "file": "bell.ogg",
+            "block": "gold block"
+        },
+        "Chime": {
+            "id": 8,
+            "file": "icechime.ogg",
+            "block": "ice"
+        },
+        "Xylophone": {
+            "id": 9,
+            "file": "xylobone.ogg",
+            "block": "bone"
+        },
+        "Iron Xylophone": {
+            "id": 10,
+            "file": "iron_xylophone.ogg",
+            "block": "iron block"
+        },
+        "Cowbell": {
+            "id": 11,
+            "file": "cow_bell.ogg",
+            "block": "soul sand"
+        },
+        "Didgeridoo": {
+            "id": 12,
+            "file": "didgeridoo.ogg",
+            "block": "pumpkin"
+        },
+        "Bit": {
+            "id": 13,
+            "file": "bit.ogg",
+            "block": "emerald block"
+        },
+        "Banjo": {
+            "id": 14,
+            "file": "banjo.ogg",
+            "block": "haybale"
+        },
+        "Pling": {
+            "id": 15,
+            "file": "pling.ogg",
+            "block": "glowstone"
+        },
+        "Trumpet": {
+            "id": 16,
+            "file": "trumpet.ogg",
+            "block": "waxed copper"
+        },
+        "Exposed Trumpet": {
+            "id": 17,
+            "file": "trumpet_exposed.ogg",
+            "block": "waxed exposed copper"
+        },
+        "Weathered Trumpet": {
+            "id": 18,
+            "file": "trumpet_weathered.ogg",
+            "block": "waxed weathered copper"
+        },
+        "Oxidized Trumpet": {
+            "id": 19,
+            "file": "trumpet_oxidized.ogg",
+            "block": "waxed oxidized copper"
+        }
+    }
+}
